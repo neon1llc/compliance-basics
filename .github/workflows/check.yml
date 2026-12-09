@@ -38,6 +38,8 @@ jobs:
             --exclude '^https?://(www\.)?(consumer\.)?ftc\.gov/'
             --exclude '^https?://github\.com/neon1llc/'
             --exclude '^https?://www\.cyber\.gov\.au/'
+            --exclude '^https?://www\.ecfr\.gov/'
+            --exclude '^https?://www\.federalregister\.gov/'
             --exclude '^https?://www\.fda\.gov/'
             --exclude '^https?://www\.nysed\.gov/'
             './**/*.md'
