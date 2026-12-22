@@ -4,7 +4,7 @@ name: check
 # twenty days, working relative links, and prose without dashes or semicolons
 on:
   push:
-    branches: [main]
+    branches: [main, 'fix/**']
   pull_request:
 
 jobs:
