@@ -1,6 +1,10 @@
-// check.mjs: the repository's one check, with no dependencies. Every page has front matter, a review
-// date, and a Sources section with at least one link. Walkthroughs and plans keep their shape. Every
-// relative link points at a file that exists. Prose stays free of dashes and semicolons.
+// tools/check.mjs - Run the repository's one check, with no dependencies.
+// Usage: node tools/check.mjs
+//
+// Every page has front matter, a review date, and a Sources section with at least one link.
+// Walkthroughs and plans keep their shape. Every relative link points at a file that exists. Prose
+// stays free of dashes and semicolons.
+
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, dirname, resolve, relative, basename } from "node:path";
 
