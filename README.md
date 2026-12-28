@@ -2,12 +2,10 @@
 
 Plain-language compliance guides and training for small businesses, from [neon1](https://neon1.tech).
 
-**This is training, not legal advice or a compliance determination.** The guides explain rules in plain words and point to the official text, and rules change. Whether a business meets a rule is for its lawyer, auditor, or regulator to decide. For decisions with real consequences, such as whether a breach must be reported, talk to a qualified attorney. Each page shows when it was last reviewed.
-
-**Status:** stable. Accuracy and source updates only, no new modules for now.
+**This is training, not legal advice.** The guides explain rules in plain words and point to the official text. For decisions with real consequences, such as whether a breach must be reported, talk to a qualified attorney. Each page shows when it was last reviewed.
 
 - **Walkthroughs:** one rule each, in 20 minutes or less: who it covers, what it asks, what staff need to know, and the penalties, with primary sources.
-- **20-day learning plans:** one task a day, from the walkthroughs. The 20 days are a learning pace, not a timeline or a promise of compliance.
+- **20-day learning plans:** one task a day, from the walkthroughs. The 20 days are a learning pace.
 
 ## Domains
 
