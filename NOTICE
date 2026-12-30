@@ -4,10 +4,15 @@ Copyright (c) 2026 neon1 LLC (neon1.tech)
 Compliance Basics is a neon1 project: plain-language compliance guides and training for small businesses.
 https://github.com/neon1llc/compliance-basics
 
-Required credit: "Based on Compliance Basics by neon1 (neon1.tech)"
+Required credit: "Based on Compliance Basics by neon1 (neon1.tech), CC BY-SA 4.0"
 
 Written material (everything except tools/ and .github/) is under CC BY-SA 4.0,
 see LICENSE. Code (tools/ and .github/) is under the MIT License, see LICENSE-CODE.
-The names "Compliance Basics" and "neon1" and the neon1 logo are reserved, see TRADEMARK.md.
+The names "Compliance Basics" and "neon1" and the neon1 logo are reserved, see
+https://github.com/neon1llc/.github/blob/main/TRADEMARK.md
+
+U.S. laws, regulations, and federal government publications cited here are in
+the public domain. Industry standards such as PCI DSS and ICH guidelines belong
+to their publishers and are cited by number, not copied. See ATTRIBUTIONS.md.
 
 Keep this file in copies and adaptations.

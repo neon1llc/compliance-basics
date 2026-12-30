@@ -55,8 +55,8 @@ node tools/check.mjs
 |---|---|---|
 | Written material (everything except `tools/` and `.github/`) | [CC BY-SA 4.0](LICENSE) | Share, teach from, and adapt it, even commercially. Credit it as *"Based on Compliance Basics by neon1 (neon1.tech), CC BY-SA 4.0"* and share changes under the same license. |
 | Code (`tools/`, `.github/`) | [MIT](LICENSE-CODE) | Use it for anything, keeping the copyright notice. |
-| The Compliance Basics and neon1 names and the neon1 logo | Reserved | Not covered by either license. See [TRADEMARK.md](TRADEMARK.md). |
+| The Compliance Basics and neon1 names and the neon1 logo | Reserved | Not covered by either license. See [TRADEMARK.md](https://github.com/neon1llc/.github/blob/main/TRADEMARK.md). |
 
 Compliance Basics is © 2026 neon1 LLC. Keep the [NOTICE](NOTICE) file in copies and adaptations. Laws and government publications cited here are public domain. Standards such as PCI DSS and WCAG belong to their publishers and are cited, not copied. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
-Found something wrong or out of date? See [SECURITY.md](SECURITY.md).
+Found something wrong or out of date? See [SECURITY.md](https://github.com/neon1llc/.github/blob/main/SECURITY.md).
