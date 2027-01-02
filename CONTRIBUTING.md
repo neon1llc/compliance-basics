@@ -8,6 +8,8 @@ People make real decisions from these guides, so accuracy comes first.
 - Updates when a rule changes, a deadline moves, or a penalty amount is adjusted.
 - Translations, accessibility fixes, and printable versions.
 
+Send any of these to <hello@neon1.tech> or [report a bug](https://neon1.tech/report-bug/).
+
 ## How a domain is laid out
 
 ```
